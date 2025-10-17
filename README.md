@@ -49,6 +49,8 @@ npm install jspdf html2canvas
 ```
 resume-system/
  ┣ src/
+ ┃ ┣ utils/
+     ┣ generateSummary.js
  ┃ ┣ components/
  ┃ ┃ ┣ ResumeForm.jsx
  ┃ ┃ ┣ ResumePreview.jsx
